@@ -1,0 +1,9 @@
+-- Kick script
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+-- Kick message
+local message = "Not authorised. Follow and join Discord in bio to get autohirse."
+
+-- Kick the player
+player:Kick(message)
